@@ -2,7 +2,7 @@ name: Build EXE
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main",'master' ]
 
 jobs:
   build:
@@ -31,5 +31,5 @@ jobs:
     - name: Upload Artifact
       uses: actions/upload-artifact@v4
       with:
-        name: DataEngine_2026_Windows
+        name: ParserXLS_Windows
         path: dist/DataEngine_2026.exe
