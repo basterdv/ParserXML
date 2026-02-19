@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Конфиги и логи (обычно не пушатся, чтобы у каждого были свои)
+app.log
+config.json
+
+# IDE
+.vscode/
+.idea/
+
+# Тесты
+.pytest_cache/
+.coverage
