@@ -1,0 +1,9 @@
+{
+    "app_name": "Pro Parser v1.0",
+    "log_file": "app.log",
+    "theme": {
+        "width": 1000,
+        "height": 600
+    },
+    "allowed_extensions": [".xlsx", ".xlsm"]
+}
